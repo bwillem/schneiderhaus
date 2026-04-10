@@ -1,0 +1,15 @@
+# Drop real photos here with the following naming convention:
+#
+#   hero.jpg                — Homepage right-panel hero (portrait, ~2:3 ratio)
+#   gallery-dining-table.jpg
+#   gallery-built-in.jpg
+#   gallery-kitchen-1.jpg
+#   gallery-detail-1.jpg
+#   gallery-vanity.jpg
+#   gallery-panoramic.jpg
+#   about-portrait.jpg      — Workshop/portrait photo for About page (warm, candid)
+#   og-image.jpg            — Open Graph social share (1200×630)
+#
+# Once real images are in place:
+#   1. Update the `src` values in src/data/content.ts to '/images/filename.jpg'
+#   2. Remove the picsum.photos remotePatterns entry in next.config.ts

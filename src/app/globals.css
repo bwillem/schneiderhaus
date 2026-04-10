@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    /* Smooth scroll — opt-in per element where desired */
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-cream text-near-black font-sans;
+  }
+
+  /* Consistent focus style that matches the palette */
+  *:focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-near-black;
+  }
+
+  /* Ensure next/image fill containers behave correctly */
+  img {
+    @apply max-w-full;
+  }
+}
+
+@layer utilities {
+  /* Cormorant Garamond italic shorthand */
+  .text-serif-italic {
+    @apply font-serif italic;
+  }
+
+  /* Small caps for secondary labels */
+  .text-caps {
+    font-variant: small-caps;
+    letter-spacing: 0.12em;
+  }
+}
